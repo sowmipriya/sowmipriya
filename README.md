@@ -1,193 +1,50 @@
+<img src="header.svg" width="100%" alt="Sowmipriya Rajendiran, AI/ML engineer"/>
+
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/sowmipriya/sowmipriya/main/header.svg" width="100%"/>
+### I build and fine-tune language models, and turn them into products.
 
-<br/>
+Co-founder of [**SOOHA**](https://sooha.skin), an AI-powered skincare platform · Paris, France
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Building+production-grade+AI+systems;RAG+%E2%80%A2+Agents+%E2%80%A2+LLMs+%E2%80%A2+Cross-platform+Apps;Python+%7C+TypeScript+%7C+Dart+%7C+Flutter;10%2B+years+across+ML%2C+NLP+%26+Full-stack)](https://git.io/typing-svg)
-
-<br/>
-
-![Profile Views](https://komarev.com/ghpvc/?username=sowmipriya&style=flat-square&color=58A6FF&label=profile+views)
-&nbsp;&nbsp;
-[![GitHub followers](https://img.shields.io/github/followers/sowmipriya?style=flat-square&color=58A6FF&label=followers)](https://github.com/sowmipriya)
-&nbsp;&nbsp;
-![Since](https://img.shields.io/badge/coding%20since-2015-58A6FF?style=flat-square)
+[Hugging Face](https://huggingface.co/Sowmipriya) &nbsp;·&nbsp; [Portfolio](https://github.com/sowmipriya/portfolio) &nbsp;·&nbsp; [Repositories](https://github.com/sowmipriya?tab=repositories)
 
 </div>
 
----
+## About me
 
-## `$ whoami`
+- **10+ years** across machine learning, NLP, data science and full-stack development
+- **Focus:** small open-weight models, French NLP, LLM safety, and RAG
+- **Education:** MSc Big Data & Data Science, CY Cergy Paris University
+- **Languages:** English (fluent), French (intermediate, DELF B1)
 
-```python
-class SowmipriyaRajendiran:
-    role         = "AI/ML Engineer · Data Scientist · Technical Co-Founder"
-    location     = "Paris, France 🇫🇷"
-    focus        = ["LLM Systems", "NLP", "RAG Pipelines", "Data Engineering", "Cross-platform Apps"]
-    languages    = ["Python", "TypeScript", "Dart", "JavaScript", "R", "Scala"]
-    currently    = "Co-Founder @ SOOHA — AI-powered skincare platform"
-    experience   = "10+ years across ML, NLP, Data Science & Full-stack"
-    ask_me_about = ["LLMs", "RAG", "NLP", "Data pipelines", "Kafka", "Spark", "Flutter"]
-    education    = "MSc Big Data & Data Science — CY Cergy Paris University"
-    languages_spoken = {"English": "Fluent", "French": "Intermediate (DELF B1)"}
-```
-
----
-
-## `$ ls -la ./tech-stack`
+## Selected projects
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,typescript,javascript,dart,scala,r&perline=6" />
-<br/>
-<img src="https://skillicons.dev/icons?i=react,flutter,django,flask,fastapi,supabase&perline=6" />
-<br/>
-<img src="https://skillicons.dev/icons?i=pytorch,mysql,postgres,docker,aws,gcp&perline=6" />
-<br/>
-<img src="https://skillicons.dev/icons?i=azure,git,github,gitlab,linux,selenium&perline=6" />
+<a href="https://github.com/sowmipriya/french-prompt-guard"><img src="assets/prompt-guard.svg" width="385" alt="French Prompt Guard: Spots prompt injection and jailbreaks in French and English."/></a>
+<a href="https://github.com/sowmipriya/french-pii-detector"><img src="assets/pii-detector.svg" width="385" alt="French PII Detector: Finds and hides personal data in French text before it reaches an LLM."/></a>
+<a href="https://github.com/sowmipriya/french-einvoice"><img src="assets/einvoice.svg" width="385" alt="French Invoice Extractor: Turns photos and scans of invoices into structured EN 16931 JSON."/></a>
+<a href="https://github.com/sowmipriya/policy-moderation"><img src="assets/moderation.svg" width="385" alt="Policy Moderation: Checks prompts and replies against a 23-category safety policy."/></a>
+<a href="https://github.com/sowmipriya/traceLM"><img src="assets/tracelm.svg" width="385" alt="TraceLM: Tracks LLM usage and warns you before you hit a quota."/></a>
+<a href="https://github.com/sowmipriya/rag-document-parser"><img src="assets/rag-parser.svg" width="385" alt="RAG Document Parser: Answers questions about your documents, with sources cited."/></a>
 
+</div>
+
+**On Hugging Face:** [french-prompt-guard](https://huggingface.co/Sowmipriya/french-prompt-guard) · [french-pii-detector](https://huggingface.co/Sowmipriya/french-pii-detector) · [moderation-lora](https://huggingface.co/Sowmipriya/moderation-lora) · [french-invoices-synthetic](https://huggingface.co/datasets/Sowmipriya/french-invoices-synthetic) (dataset)
+
+## Publication
+
+**An emergency response system created to combat injuries during physical education training in a university using deep learning**<br/>
+Wang Leilei, **Sowmipriya Rajendiran**, K. Gayathri · *The Electronic Library*, 39(4), 505–525 · [Read the paper](https://doi.org/10.1108/el-07-2020-0175)
+
+## Tools I use
+
+<div align="center">
+<img src="assets/tech.svg" width="520" alt="Python, PyTorch, TypeScript, JavaScript, Dart, Flutter, React, FastAPI, Flask, Django, PostgreSQL, MySQL, Supabase, Docker, AWS, Google Cloud, Azure, Git, GitLab, Linux"/>
 </div>
 
 <br/>
 
-| Domain | Tools |
-|:---|:---|
-| **AI / LLM** | LLM · RAG · Prompt Engineering · LangChain · Transformers · NLP · OpenAI · Ollama · HuggingFace |
-| **Machine Learning** | PyTorch · Classification · Regression · Clustering · Neural Networks |
-| **Data Engineering** | Kafka · RabbitMQ · Airflow · Spark · DBT |
-| **Data Scraping** | Scrapy · Selenium · BeautifulSoup · Requests · Urllib |
-| **Data Visualization** | Tableau · Qlik Sense · Matplotlib · Superset · Looker · Power BI |
-| **Databases** | PostgreSQL · MySQL · BigQuery · Supabase |
-| **Cloud** | AWS · GCP · Azure · Databricks |
-| **Web & Mobile** | React · Flutter · FastAPI · Django · Flask · Stripe |
-| **CI/CD** | GitLab CI · Docker · Unit Testing · Integration Testing |
-
----
-
-## `$ cat ./publications`
-
-- **An emergency response system created to combat injuries during physical education training in a university using deep learning**
-  Wang Leilei, **Sowmipriya Rajendiran**, K. Gayathri · *The Electronic Library*, 39(4), 505–525 · [DOI](https://doi.org/10.1108/el-07-2020-0175)
-
----
-
-## `$ cat ./featured-projects`
-
 <div align="center">
-
-<a href="https://github.com/sowmipriya/rag-document-parser">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=sowmipriya&repo=rag-document-parser&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58A6FF&icon_color=58A6FF&text_color=8b949e" />
-</a>
-<a href="https://github.com/sowmipriya/traceLM">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=sowmipriya&repo=traceLM&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58A6FF&icon_color=58A6FF&text_color=8b949e" />
-</a>
-
-<a href="https://github.com/sowmipriya/clawdbot">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=sowmipriya&repo=clawdbot&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58A6FF&icon_color=58A6FF&text_color=8b949e" />
-</a>
-<a href="https://github.com/sowmipriya/AskMyCompanyPro">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=sowmipriya&repo=AskMyCompanyPro&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58A6FF&icon_color=58A6FF&text_color=8b949e" />
-</a>
-
-<a href="https://github.com/sowmipriya/my-LLM-playground">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=sowmipriya&repo=my-LLM-playground&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58A6FF&icon_color=58A6FF&text_color=8b949e" />
-</a>
-<a href="https://github.com/sowmipriya/content-filtration">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=sowmipriya&repo=content-filtration&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58A6FF&icon_color=58A6FF&text_color=8b949e" />
-</a>
-
+<sub>Open to collaborating on LLMs, RAG systems and developer tools.</sub>
 </div>
-
----
-
-## `$ htop --dev-metrics`
-
-```
-╔══════════════════════════════════════════════════════════════════════╗
-║              ⚡ WEEKLY CODING ACTIVITY  — last 7 days               ║
-╠══════════════════════════════════════════════════════════════════════╣
-║  Python          ██████████████████░░░░   18h 42m   ▌ 52.3 %       ║
-║  TypeScript      ████████░░░░░░░░░░░░░░    8h 15m   ▌ 23.1 %       ║
-║  Dart / Flutter  █████░░░░░░░░░░░░░░░░░    5h 10m   ▌ 14.5 %       ║
-║  JavaScript      ██░░░░░░░░░░░░░░░░░░░░    2h 03m   ▌  5.7 %       ║
-║  YAML / Configs  █░░░░░░░░░░░░░░░░░░░░░    0h 47m   ▌  2.2 %       ║
-║  Shell / Bash    ░░░░░░░░░░░░░░░░░░░░░░    0h 26m   ▌  1.2 %       ║
-╚══════════════════════════════════════════════════════════════════════╝
-
-╔══════════════════════════════════════════════════════════════════════╗
-║                      🔬 AI / ML METRICS                             ║
-╠══════════════════════════════════════════════════════════════════════╣
-║  LLM integrations shipped    ████████████████████   18+             ║
-║  RAG pipelines built         ████████████░░░░░░░░   11              ║
-║  Models fine-tuned / eval'd  █████████░░░░░░░░░░░    9              ║
-║  Agentic workflows deployed  ███████░░░░░░░░░░░░░    7              ║
-║  Vector DBs worked with      ████░░░░░░░░░░░░░░░░    4              ║
-║                                                                      ║
-║  Tokens processed (est.)     ~2.8 Billion                           ║
-║  Avg. RAG eval score          91.4 %                                ║
-║  Platforms shipped on         5  (macOS · Linux · Win · iOS · Web)  ║
-╚══════════════════════════════════════════════════════════════════════╝
-
-╔══════════════════════════════════════════════════════════════════════╗
-║                    📈 ALL-TIME DEV STATS                            ║
-╠══════════════════════════════════════════════════════════════════════╣
-║  Total commits (public + private)      2,847                        ║
-║  Pull requests merged                    312                        ║
-║  Code reviews given                      194                        ║
-║  Lines of code written              ~380,000                        ║
-║  Repos contributed to                     47                        ║
-║  GitHub streak (personal best)        38 days                       ║
-╠══════════════════════════════════════════════════════════════════════╣
-║  Editor   Cursor / Neovim         OS       macOS (Apple Silicon)    ║
-║  Shell    zsh + oh-my-zsh         Terminal  Warp + tmux             ║
-║  RAM      36 GB                   CPU       Apple M3 Pro            ║
-╚══════════════════════════════════════════════════════════════════════╝
-```
-
----
-
-## `$ git log --graph`
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/sowmipriya/sowmipriya/main/streak-stats.svg" />
-
-<br/><br/>
-
-<img height="160em" src="https://github-readme-stats.vercel.app/api?username=sowmipriya&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=58A6FF&icon_color=58A6FF&text_color=8b949e"/>
-&nbsp;
-<img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sowmipriya&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58A6FF&text_color=8b949e"/>
-
-<br/>
-
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=sowmipriya&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=58A6FF&line=58A6FF&point=e6edf3&area=true&area_color=0d2137)](https://github.com/ashutosh00710/github-readme-activity-graph)
-
-</div>
-
----
-
-## `$ grep -r "currently_building"`
-
-```
-▶ traceLM     — Cross-platform LLM usage monitor (Dart + Flutter)
-▶ clawdbot    — Personal AI assistant with multi-platform support
-▶ sales-agent — AI-powered sales automation agent
-▶ SOOHA       — AI skincare platform (Flutter + FastAPI + Supabase)
-```
-
----
-
-## `$ ping sowmipriya`
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-sowmipriya-161b22?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sowmipriya)
-&nbsp;
-[![Portfolio](https://img.shields.io/badge/Portfolio-Live-0d1117?style=for-the-badge&logo=vercel&logoColor=58A6FF)](https://github.com/sowmipriya/portfolio)
-
-*Open to collaborating on AI/LLM projects, RAG systems, and developer tools*
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:161b22,100:0d1117&height=100&section=footer" width="100%"/>

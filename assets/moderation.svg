@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-5 -6 430 188" width="430" height="188" role="img" aria-label="Policy Moderation: Checks prompts and replies against a 23-category safety policy.">
+  <rect x="1" y="1" width="418" height="174" rx="14" fill="#1a2e38" stroke="#35515e"/>
+  <text x="26" y="38" font-family="-apple-system,'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif" font-size="11" font-weight="600" letter-spacing="1.6" fill="#f2b8c6">LLM SAFETY</text>
+  <text x="26" y="68" font-family="Georgia,'Times New Roman',serif" font-size="22" font-weight="bold" fill="#f0ece8">Policy Moderation</text>
+  <text x="26" y="96" font-family="-apple-system,'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif" font-size="15" fill="#c9d6dc">Checks prompts and replies against</text>
+  <text x="26" y="117" font-family="-apple-system,'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif" font-size="15" fill="#c9d6dc">a 23-category safety policy.</text>
+  <text x="26" y="150" font-family="-apple-system,'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif" font-size="12.5" fill="#93aab4">Qwen2.5-1.5B · QLoRA</text>
+</svg>
