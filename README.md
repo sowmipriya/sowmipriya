@@ -65,6 +65,13 @@ class SowmipriyaRajendiran:
 
 ---
 
+## `$ cat ./publications`
+
+- **An emergency response system created to combat injuries during physical education training in a university using deep learning**
+  Wang Leilei, **Sowmipriya Rajendiran**, K. Gayathri · *The Electronic Library*, 39(4), 505–525 · [DOI](https://doi.org/10.1108/el-07-2020-0175)
+
+---
+
 ## `$ cat ./featured-projects`
 
 <div align="center">
